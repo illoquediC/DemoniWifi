@@ -3,8 +3,8 @@
 **😈 DemoniWifi** Es una aplicación móvil con una interfaz temática diseñada para pruebas de red y auditorías de conexión Wi-Fi. La herramienta permite gestionar escaneos de redes cercanas y ejecutar secuencias de prueba con credenciales predefinidas.
 
 
-<a href="https://github.com/Jaypsmall/DemoniWifi/releases/download/android/DemoniWifi_v1.0.5.apk">
-    <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONIWIFI_v1.0.5_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+<a href="https://github.com/Jaypsmall/DemoniWifi/releases/download/android/DemoniWifi_v1.0.666.apk">
+    <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONIWIFI_v1.0.666_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
   </a>
 
 
@@ -37,6 +37,15 @@
 3. **Ingresar credenciales:** Ingrese la clave de prueba en el campo *Clave de Abyss (General)*. 
 
 4. **Ejecutar:** Presione **INVOCAR ATAQUE SECUENCIAL** para iniciar la secuencia de prueba en los objetivos seleccionados.
+
+---
+
+## 🔗 Familia Demoni Apps
+
+* **😈 DemoniTalk:** [https://jaypsmall.github.io/DemoniTalk/](https://jaypsmall.github.io/DemoniTalk/) — Edición estándar.
+* **👑 DemoniTalk Pro:** [https://jaypsmall.github.io/DemoniTalk-Pro/](https://jaypsmall.github.io/DemoniTalk-Pro/) — Edición profesional con doble reconocimiento de voz, accesibilidad y modo IA.
+* **🎨 DemoniDraw:** [https://jaypsmall.github.io/DemoniDraw/](https://jaypsmall.github.io/DemoniDraw/) — Automatización por gestos y figuras preconfiguradas (aplicación actual).
+* **📡 DemoniWifi:** [https://jaypsmall.github.io/DemoniWifi/](https://jaypsmall.github.io/DemoniWifi/) — Utilidades WiFi.
 
 ---
 
